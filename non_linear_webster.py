@@ -168,29 +168,37 @@ if __name__ == "__main__":
     bounds, lin_con = build_constraints(q, s, L)
     inputs = (q, s, N, travel_time, L, p_platoon)
 
-    # Multi-start over random initial offsets to avoid local minima
-    best_res = None
+    K = 100
+    runs = []
     rng = np.random.default_rng(42)
+    for k in range(K):
+        w0 = rng.uniform(0.0, 1.0, size=N); w0[0] = 0.0
+        x0 = np.concatenate([[100.0], np.full(N, 57.0), w0])
+        res = minimize(objective, x0, args=(inputs,), method="SLSQP",
+                    bounds=bounds, constraints=[lin_con],
+                    options={"maxiter": 500, "ftol": 1e-8})
+        if res.success:
+            runs.append(res)
 
-    for trial in range(10):
-        C0 = 100.0
-        g0 = np.full(N, 55.0)
-        w0 = rng.uniform(0.0, 1.0, size=N)
-        w0[0] = 0.0
-        x0 = np.concatenate([[C0], g0, w0])
+    if not runs:
+        raise RuntimeError("No start converged")
 
-        res = minimize(
-            objective,
-            x0,
-            args=(inputs,),
-            method="SLSQP",
-            bounds=bounds,
-            constraints=[lin_con],
-            options={"maxiter": 500, "ftol": 1e-8},
-        )
+    vals = np.array([r.fun for r in runs])
+    best_res = runs[int(np.argmin(vals))]
+    distinct = np.unique(np.round(vals, 3))
+    hits = np.sum(np.isclose(vals, best_res.fun, atol=1e-3))
 
-        if res.success and (best_res is None or res.fun < best_res.fun):
-            best_res = res
+    print(f"Converged runs: {len(runs)}/{K}")
+    print(f"Distinct local minima: {len(distinct)}")
+    print(f"Best found in {hits}/{len(runs)} runs")
+
+    # Shadow prices (needs a SciPy version that returns them)
+    mu = getattr(best_res, "multipliers", None)
+    if mu is not None:
+        slack = lin_con.ub - lin_con.A @ best_res.x
+        for j, (m, sl) in enumerate(zip(np.ravel(mu), slack)):
+            if sl < 1e-6:
+                print(f"Rule {j}: binding, mu = {m:.4f} car-h/h per unit")
 
     C_opt = best_res.x[0]
     g_opt = best_res.x[1 : N + 1]
