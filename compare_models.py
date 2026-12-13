@@ -83,7 +83,7 @@ def run_comparison():
     best_nlp = None
     rng = np.random.default_rng(42)
 
-    for _ in range(10):
+    for _ in range(100):
         w0 = rng.uniform(0.0, 1.0, size=N)
         w0[0] = 0.0
         x0 = np.concatenate([[100.0], np.full(N, 55.0), w0])

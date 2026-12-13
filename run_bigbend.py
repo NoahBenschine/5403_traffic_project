@@ -105,7 +105,7 @@ def run_bigbend_comparison(json_path="pipeline/build/optimizer_input.json"):
     best_nlp = None
     rng = np.random.default_rng(42)
 
-    for _ in range(25):
+    for _ in range(100):
         C0 = rng.uniform(max(C_min, 90.0), C_max)
         g0 = np.clip(alpha * (C0 - L), g_min + 0.5, C0 - L - g_min - 0.5)
         w0 = rng.uniform(0.0, 1.0, size=N)
