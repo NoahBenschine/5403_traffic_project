@@ -1,0 +1,20 @@
+# Big Bend Blvd & Forest Park Pkwy, St. Louis County turning-movement count, 6/30/2021 (Moses/Jesse/Louis), 15-minute rows, 5:00-6:00 PM.
+# TRANSCRIBED BY EYE from scanned page 7 of data/measured/county-timing/051-forest-park-pkwy.pdf; verified by verify_counts.py.
+# approach: SB = Big Bend from North, WB = Forest Park Pkwy from East, NB = Big Bend from South, EB = Forest Park Pkwy from West
+hour,approach,L,T,R,peds,app_total
+17:00,SB,26,115,31,5,177
+17:15,SB,30,146,24,0,200
+17:30,SB,27,113,25,2,167
+17:45,SB,37,131,25,1,194
+17:00,WB,41,216,61,0,318
+17:15,WB,47,201,68,0,316
+17:30,WB,23,154,50,0,227
+17:45,WB,37,142,41,0,220
+17:00,NB,25,105,18,3,151
+17:15,NB,26,118,21,4,169
+17:30,NB,29,90,16,1,136
+17:45,NB,15,102,20,0,137
+17:00,EB,63,185,14,0,262
+17:15,EB,86,200,19,0,305
+17:30,EB,39,142,13,2,196
+17:45,EB,51,134,17,0,202

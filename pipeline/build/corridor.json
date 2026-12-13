@@ -1,0 +1,583 @@
+{
+ "meta": {
+  "name": "Big Bend Blvd, Forest Park Pkwy to Clayton Rd (St. Louis County, MO)",
+  "peak": "PM",
+  "built": "2026-11-23T23:02:53",
+  "version": "v2",
+  "peak_hour_factor": 0.0972,
+  "peak_hour_factor_evidence": "median of 11 County stations (PkHrVol/AWT)",
+  "approach_volume_sources": {
+   "measured": 16,
+   "derived": 0,
+   "assumed": 0
+  },
+  "design_hour": "17:00",
+  "timing_pattern": "37",
+  "lights_with_measured_timing": [
+   "051",
+   "040",
+   "063",
+   "034"
+  ]
+ },
+ "lights": [
+  {
+   "id": "051",
+   "name": "Forest Park Pkwy",
+   "cross_street": "Forest Park Parkway",
+   "lat": 38.6515,
+   "lon": -90.31493,
+   "approaches": {
+    "NB": {
+     "q_vph": 585.0,
+     "q_source": "measured",
+     "q_evidence": "St. Louis County turning-movement count 051-forest-park-pkwy-2021-06-30.csv, 17:00-18:00 (L 95, T 415, R 75)",
+     "q_ref": "county-counts/051-forest-park-pkwy-2021-06-30.csv",
+     "lanes": 2,
+     "lanes_source": "measured (MoDOT segment lanes)",
+     "s_vph": 2632.5,
+     "s_source": "derived",
+     "turn_share": {
+      "L": 0.1624,
+      "T": 0.7094,
+      "R": 0.1282
+     },
+     "turn_source": "measured",
+     "turn_evidence": "St. Louis County turning-movement count 051-forest-park-pkwy-2021-06-30.csv, 17:00-18:00 (L 95, T 415, R 75)",
+     "s_lanes_vph": 3600,
+     "s_evidence": "effective: q / Y_block, Y_block = 0.222 = critical flow ratio of this block along the County phase sequence (measured volumes, lanes; 1800 veh/h/lane)"
+    },
+    "SB": {
+     "q_vph": 730.0,
+     "q_source": "measured",
+     "q_evidence": "St. Louis County turning-movement count 051-forest-park-pkwy-2021-06-30.csv, 17:00-18:00 (L 120, T 505, R 105)",
+     "q_ref": "county-counts/051-forest-park-pkwy-2021-06-30.csv",
+     "lanes": 2,
+     "lanes_source": "measured (MoDOT segment lanes)",
+     "s_vph": 3285.0,
+     "s_source": "derived",
+     "turn_share": {
+      "L": 0.1644,
+      "T": 0.6918,
+      "R": 0.1438
+     },
+     "turn_source": "measured",
+     "turn_evidence": "St. Louis County turning-movement count 051-forest-park-pkwy-2021-06-30.csv, 17:00-18:00 (L 120, T 505, R 105)",
+     "s_lanes_vph": 3600,
+     "s_evidence": "effective: q / Y_block, Y_block = 0.222 = critical flow ratio of this block along the County phase sequence (measured volumes, lanes; 1800 veh/h/lane)"
+    },
+    "EB": {
+     "q_vph": 963.0,
+     "q_source": "measured",
+     "q_evidence": "St. Louis County turning-movement count 051-forest-park-pkwy-2021-06-30.csv, 17:00-18:00 (L 239, T 661, R 63)",
+     "q_ref": "county-counts/051-forest-park-pkwy-2021-06-30.csv",
+     "lanes": 3,
+     "lanes_source": "measured (OpenStreetMap approach lanes, config override)",
+     "s_vph": 2456.9,
+     "s_source": "derived",
+     "turn_share": {
+      "L": 0.2482,
+      "T": 0.6864,
+      "R": 0.0654
+     },
+     "turn_source": "measured",
+     "turn_evidence": "St. Louis County turning-movement count 051-forest-park-pkwy-2021-06-30.csv, 17:00-18:00 (L 239, T 661, R 63)",
+     "s_lanes_vph": 5400,
+     "s_evidence": "effective: q / Y_block, Y_block = 0.392 = critical flow ratio of this block along the County phase sequence (measured volumes, lanes; 1800 veh/h/lane)"
+    },
+    "WB": {
+     "q_vph": 1081.0,
+     "q_source": "measured",
+     "q_evidence": "St. Louis County turning-movement count 051-forest-park-pkwy-2021-06-30.csv, 17:00-18:00 (L 148, T 713, R 220)",
+     "q_ref": "county-counts/051-forest-park-pkwy-2021-06-30.csv",
+     "lanes": 3,
+     "lanes_source": "measured (OpenStreetMap approach lanes, config override)",
+     "s_vph": 2758.0,
+     "s_source": "derived",
+     "turn_share": {
+      "L": 0.1369,
+      "T": 0.6596,
+      "R": 0.2035
+     },
+     "turn_source": "measured",
+     "turn_evidence": "St. Louis County turning-movement count 051-forest-park-pkwy-2021-06-30.csv, 17:00-18:00 (L 148, T 713, R 220)",
+     "s_lanes_vph": 5400,
+     "s_evidence": "effective: q / Y_block, Y_block = 0.392 = critical flow ratio of this block along the County phase sequence (measured volumes, lanes; 1800 veh/h/lane)"
+    }
+   },
+   "timing": {
+    "source": "measured",
+    "sheet": "051-forest-park-pkwy.pdf",
+    "sheet_date": "October 21, 2026",
+    "pattern": "37",
+    "C_s": 120,
+    "offset_county_s": 10,
+    "splits": {
+     "1": 18,
+     "2": 42,
+     "3": 18,
+     "4": 42,
+     "5": 18,
+     "6": 42,
+     "7": 18,
+     "8": 42
+    },
+    "main_phases": [
+     3,
+     4,
+     7,
+     8
+    ],
+    "side_phases": [
+     1,
+     2,
+     5,
+     6
+    ],
+    "main_block_s": 60,
+    "side_block_s": 60,
+    "clearance_main_s": 11.8,
+    "clearance_side_s": 11.6,
+    "L_s": 23.4,
+    "yellow_main_s": 5.4,
+    "all_red_main_s": 0.5,
+    "yellow_side_s": 5.3,
+    "all_red_side_s": 0.5,
+    "g_main_s": 48.2,
+    "lead_left_s": 18.0,
+    "main_start_s": 112.0,
+    "lost_time_basis": "signal_sequence",
+    "note": "2-phase reduction (signal_sequence): main green = Big Bend block minus its clearances; main start = County offset (start of Big Bend through green) minus the leading protected-left split"
+   }
+  },
+  {
+   "id": "040",
+   "name": "Forsyth",
+   "cross_street": "Forsyth Boulevard",
+   "lat": 38.64736,
+   "lon": -90.31578,
+   "approaches": {
+    "NB": {
+     "q_vph": 854.0,
+     "q_source": "measured",
+     "q_evidence": "St. Louis County turning-movement count 040-forsyth-2017-03-03.csv, 17:00-18:00 (L 164, T 580, R 110)",
+     "q_ref": "county-counts/040-forsyth-2017-03-03.csv",
+     "lanes": 2,
+     "lanes_source": "measured (MoDOT segment lanes)",
+     "s_vph": 2555.7,
+     "s_source": "derived",
+     "turn_share": {
+      "L": 0.192,
+      "T": 0.6792,
+      "R": 0.1288
+     },
+     "turn_source": "measured",
+     "turn_evidence": "St. Louis County turning-movement count 040-forsyth-2017-03-03.csv, 17:00-18:00 (L 164, T 580, R 110)",
+     "s_lanes_vph": 3600,
+     "s_evidence": "effective: q / Y_block, Y_block = 0.334 = critical flow ratio of this block along the County phase sequence (measured volumes, lanes; 1800 veh/h/lane)"
+    },
+    "SB": {
+     "q_vph": 977.0,
+     "q_source": "measured",
+     "q_evidence": "St. Louis County turning-movement count 040-forsyth-2017-03-03.csv, 17:00-18:00 (L 102, T 842, R 33)",
+     "q_ref": "county-counts/040-forsyth-2017-03-03.csv",
+     "lanes": 2,
+     "lanes_source": "measured (MoDOT segment lanes)",
+     "s_vph": 2923.8,
+     "s_source": "derived",
+     "turn_share": {
+      "L": 0.1044,
+      "T": 0.8618,
+      "R": 0.0338
+     },
+     "turn_source": "measured",
+     "turn_evidence": "St. Louis County turning-movement count 040-forsyth-2017-03-03.csv, 17:00-18:00 (L 102, T 842, R 33)",
+     "s_lanes_vph": 3600,
+     "s_evidence": "effective: q / Y_block, Y_block = 0.334 = critical flow ratio of this block along the County phase sequence (measured volumes, lanes; 1800 veh/h/lane)"
+    },
+    "EB": {
+     "q_vph": 710.0,
+     "q_source": "measured",
+     "q_evidence": "St. Louis County turning-movement count 040-forsyth-2017-03-03.csv, 17:00-18:00 (L 51, T 296, R 363)",
+     "q_ref": "county-counts/040-forsyth-2017-03-03.csv",
+     "lanes": 3,
+     "lanes_source": "measured (OpenStreetMap approach lanes, config override)",
+     "s_vph": 2635.1,
+     "s_source": "derived",
+     "turn_share": {
+      "L": 0.0718,
+      "T": 0.4169,
+      "R": 0.5113
+     },
+     "turn_source": "measured",
+     "turn_evidence": "St. Louis County turning-movement count 040-forsyth-2017-03-03.csv, 17:00-18:00 (L 51, T 296, R 363)",
+     "s_lanes_vph": 5400,
+     "s_evidence": "effective: q / Y_block, Y_block = 0.269 = critical flow ratio of this block along the County phase sequence (measured volumes, lanes; 1800 veh/h/lane)"
+    },
+    "WB": {
+     "q_vph": 745.0,
+     "q_source": "measured",
+     "q_evidence": "St. Louis County turning-movement count 040-forsyth-2017-03-03.csv, 17:00-18:00 (L 333, T 198, R 214)",
+     "q_ref": "county-counts/040-forsyth-2017-03-03.csv",
+     "lanes": 3,
+     "lanes_source": "measured (OpenStreetMap approach lanes, config override)",
+     "s_vph": 2764.9,
+     "s_source": "derived",
+     "turn_share": {
+      "L": 0.447,
+      "T": 0.2658,
+      "R": 0.2872
+     },
+     "turn_source": "measured",
+     "turn_evidence": "St. Louis County turning-movement count 040-forsyth-2017-03-03.csv, 17:00-18:00 (L 333, T 198, R 214)",
+     "s_lanes_vph": 5400,
+     "s_evidence": "effective: q / Y_block, Y_block = 0.269 = critical flow ratio of this block along the County phase sequence (measured volumes, lanes; 1800 veh/h/lane)"
+    }
+   },
+   "timing": {
+    "source": "measured",
+    "sheet": "040-forsyth-blvd.pdf",
+    "sheet_date": "December 10, 2024",
+    "pattern": "37",
+    "C_s": 120,
+    "offset_county_s": 44,
+    "splits": {
+     "1": 15,
+     "2": 41,
+     "3": 34,
+     "4": 30,
+     "5": 19,
+     "6": 37
+    },
+    "main_phases": [
+     1,
+     2,
+     5,
+     6
+    ],
+    "side_phases": [
+     3,
+     4
+    ],
+    "main_block_s": 56,
+    "side_block_s": 64,
+    "clearance_main_s": 10.6,
+    "clearance_side_s": 10.8,
+    "L_s": 21.4,
+    "yellow_main_s": 4.8,
+    "all_red_main_s": 0.5,
+    "yellow_side_s": 4.9,
+    "all_red_side_s": 0.5,
+    "g_main_s": 45.4,
+    "lead_left_s": 17.0,
+    "main_start_s": 27.0,
+    "lost_time_basis": "signal_sequence",
+    "note": "2-phase reduction (signal_sequence): main green = Big Bend block minus its clearances; main start = County offset (start of Big Bend through green) minus the leading protected-left split"
+   }
+  },
+  {
+   "id": "063",
+   "name": "Wydown",
+   "cross_street": "Wydown Boulevard",
+   "lat": 38.64332,
+   "lon": -90.3166,
+   "approaches": {
+    "NB": {
+     "q_vph": 743.0,
+     "q_source": "measured",
+     "q_evidence": "St. Louis County turning-movement count 063-wydown-2025-09-26.csv, 17:00-18:00 (L 33, T 602, R 108)",
+     "q_ref": "county-counts/063-wydown-2025-09-26.csv",
+     "lanes": 2,
+     "lanes_source": "measured (MoDOT segment lanes)",
+     "s_vph": 1639.1,
+     "s_source": "derived",
+     "turn_share": {
+      "L": 0.0444,
+      "T": 0.8102,
+      "R": 0.1454
+     },
+     "turn_source": "measured",
+     "turn_evidence": "St. Louis County turning-movement count 063-wydown-2025-09-26.csv, 17:00-18:00 (L 33, T 602, R 108)",
+     "s_lanes_vph": 3600,
+     "s_evidence": "effective: q / Y_block, Y_block = 0.453 = critical flow ratio of this block along the County phase sequence (measured volumes, lanes; 1800 veh/h/lane)"
+    },
+    "SB": {
+     "q_vph": 1630.0,
+     "q_source": "measured",
+     "q_evidence": "St. Louis County turning-movement count 063-wydown-2025-09-26.csv, 17:00-18:00 (L 64, T 1511, R 55)",
+     "q_ref": "county-counts/063-wydown-2025-09-26.csv",
+     "lanes": 2,
+     "lanes_source": "measured (MoDOT segment lanes)",
+     "s_vph": 3595.8,
+     "s_source": "derived",
+     "turn_share": {
+      "L": 0.0393,
+      "T": 0.927,
+      "R": 0.0337
+     },
+     "turn_source": "measured",
+     "turn_evidence": "St. Louis County turning-movement count 063-wydown-2025-09-26.csv, 17:00-18:00 (L 64, T 1511, R 55)",
+     "s_lanes_vph": 3600,
+     "s_evidence": "effective: q / Y_block, Y_block = 0.453 = critical flow ratio of this block along the County phase sequence (measured volumes, lanes; 1800 veh/h/lane)"
+    },
+    "EB": {
+     "q_vph": 251.0,
+     "q_source": "measured",
+     "q_evidence": "St. Louis County turning-movement count 063-wydown-2025-09-26.csv, 17:00-18:00 (L 37, T 124, R 90)",
+     "q_ref": "county-counts/063-wydown-2025-09-26.csv",
+     "lanes": 2,
+     "lanes_source": "measured (OpenStreetMap approach lanes, config override)",
+     "s_vph": 1536.7,
+     "s_source": "derived",
+     "turn_share": {
+      "L": 0.1474,
+      "T": 0.494,
+      "R": 0.3586
+     },
+     "turn_source": "measured",
+     "turn_evidence": "St. Louis County turning-movement count 063-wydown-2025-09-26.csv, 17:00-18:00 (L 37, T 124, R 90)",
+     "s_lanes_vph": 3600,
+     "s_evidence": "effective: q / Y_block, Y_block = 0.163 = critical flow ratio of this block along the County phase sequence (measured volumes, lanes; 1800 veh/h/lane)"
+    },
+    "WB": {
+     "q_vph": 298.0,
+     "q_source": "measured",
+     "q_evidence": "St. Louis County turning-movement count 063-wydown-2025-09-26.csv, 17:00-18:00 (L 80, T 159, R 59)",
+     "q_ref": "county-counts/063-wydown-2025-09-26.csv",
+     "lanes": 2,
+     "lanes_source": "measured (OpenStreetMap approach lanes, config override)",
+     "s_vph": 1824.4,
+     "s_source": "derived",
+     "turn_share": {
+      "L": 0.2685,
+      "T": 0.5336,
+      "R": 0.198
+     },
+     "turn_source": "measured",
+     "turn_evidence": "St. Louis County turning-movement count 063-wydown-2025-09-26.csv, 17:00-18:00 (L 80, T 159, R 59)",
+     "s_lanes_vph": 3600,
+     "s_evidence": "effective: q / Y_block, Y_block = 0.163 = critical flow ratio of this block along the County phase sequence (measured volumes, lanes; 1800 veh/h/lane)"
+    }
+   },
+   "timing": {
+    "source": "measured",
+    "sheet": "063-wydown.pdf",
+    "sheet_date": "December 10, 2024",
+    "pattern": "37",
+    "C_s": 120,
+    "offset_county_s": 68,
+    "splits": {
+     "1": 19,
+     "2": 47,
+     "3": 20,
+     "4": 34,
+     "5": 15,
+     "6": 51,
+     "7": 20,
+     "8": 34
+    },
+    "main_phases": [
+     1,
+     2,
+     5,
+     6
+    ],
+    "side_phases": [
+     3,
+     4,
+     7,
+     8
+    ],
+    "main_block_s": 66,
+    "side_block_s": 54,
+    "clearance_main_s": 13.6,
+    "clearance_side_s": 11.6,
+    "L_s": 25.2,
+    "yellow_main_s": 6.0,
+    "all_red_main_s": 0.8,
+    "yellow_side_s": 5.3,
+    "all_red_side_s": 0.5,
+    "g_main_s": 52.4,
+    "lead_left_s": 17.0,
+    "main_start_s": 51.0,
+    "lost_time_basis": "signal_sequence",
+    "note": "2-phase reduction (signal_sequence): main green = Big Bend block minus its clearances; main start = County offset (start of Big Bend through green) minus the leading protected-left split"
+   }
+  },
+  {
+   "id": "034",
+   "name": "Clayton Rd",
+   "cross_street": "Clayton Road",
+   "lat": 38.63473,
+   "lon": -90.31856,
+   "approaches": {
+    "NB": {
+     "q_vph": 622.0,
+     "q_source": "measured",
+     "q_evidence": "St. Louis County turning-movement count 034-clayton-rd-2026-06-24.csv, 17:00-18:00 (L 126, T 419, R 77)",
+     "q_ref": "county-counts/034-clayton-rd-2026-06-24.csv",
+     "lanes": 2,
+     "lanes_source": "measured (MoDOT segment lanes)",
+     "s_vph": 1459.6,
+     "s_source": "derived",
+     "turn_share": {
+      "L": 0.2026,
+      "T": 0.6736,
+      "R": 0.1238
+     },
+     "turn_source": "measured",
+     "turn_evidence": "St. Louis County turning-movement count 034-clayton-rd-2026-06-24.csv, 17:00-18:00 (L 126, T 419, R 77)",
+     "s_lanes_vph": 3600,
+     "s_evidence": "effective: q / Y_block, Y_block = 0.426 = critical flow ratio of this block along the County phase sequence (measured volumes, lanes; 1800 veh/h/lane)"
+    },
+    "SB": {
+     "q_vph": 1626.0,
+     "q_source": "measured",
+     "q_evidence": "St. Louis County turning-movement count 034-clayton-rd-2026-06-24.csv, 17:00-18:00 (L 344, T 1244, R 38)",
+     "q_ref": "county-counts/034-clayton-rd-2026-06-24.csv",
+     "lanes": 2,
+     "lanes_source": "measured (MoDOT segment lanes)",
+     "s_vph": 3815.6,
+     "s_source": "derived",
+     "turn_share": {
+      "L": 0.2116,
+      "T": 0.7651,
+      "R": 0.0234
+     },
+     "turn_source": "measured",
+     "turn_evidence": "St. Louis County turning-movement count 034-clayton-rd-2026-06-24.csv, 17:00-18:00 (L 344, T 1244, R 38)",
+     "s_lanes_vph": 3600,
+     "s_evidence": "effective: q / Y_block, Y_block = 0.426 = critical flow ratio of this block along the County phase sequence (measured volumes, lanes; 1800 veh/h/lane)"
+    },
+    "EB": {
+     "q_vph": 892.0,
+     "q_source": "measured",
+     "q_evidence": "St. Louis County turning-movement count 034-clayton-rd-2026-06-24.csv, 17:00-18:00 (L 110, T 558, R 224)",
+     "q_ref": "county-counts/034-clayton-rd-2026-06-24.csv",
+     "lanes": 4,
+     "lanes_source": "measured (OpenStreetMap approach lanes, config override)",
+     "s_vph": 3226.0,
+     "s_source": "derived",
+     "turn_share": {
+      "L": 0.1233,
+      "T": 0.6256,
+      "R": 0.2511
+     },
+     "turn_source": "measured",
+     "turn_evidence": "St. Louis County turning-movement count 034-clayton-rd-2026-06-24.csv, 17:00-18:00 (L 110, T 558, R 224)",
+     "s_lanes_vph": 7200,
+     "s_evidence": "effective: q / Y_block, Y_block = 0.276 = critical flow ratio of this block along the County phase sequence (measured volumes, lanes; 1800 veh/h/lane)"
+    },
+    "WB": {
+     "q_vph": 1031.0,
+     "q_source": "measured",
+     "q_evidence": "St. Louis County turning-movement count 034-clayton-rd-2026-06-24.csv, 17:00-18:00 (L 237, T 685, R 109)",
+     "q_ref": "county-counts/034-clayton-rd-2026-06-24.csv",
+     "lanes": 4,
+     "lanes_source": "measured (OpenStreetMap approach lanes, config override)",
+     "s_vph": 3728.8,
+     "s_source": "derived",
+     "turn_share": {
+      "L": 0.2299,
+      "T": 0.6644,
+      "R": 0.1057
+     },
+     "turn_source": "measured",
+     "turn_evidence": "St. Louis County turning-movement count 034-clayton-rd-2026-06-24.csv, 17:00-18:00 (L 237, T 685, R 109)",
+     "s_lanes_vph": 7200,
+     "s_evidence": "effective: q / Y_block, Y_block = 0.276 = critical flow ratio of this block along the County phase sequence (measured volumes, lanes; 1800 veh/h/lane)"
+    }
+   },
+   "timing": {
+    "source": "measured",
+    "sheet": "034-clayton-rd.pdf",
+    "sheet_date": "May 12, 2026",
+    "pattern": "37",
+    "C_s": 120,
+    "offset_county_s": 23,
+    "splits": {
+     "1": 27,
+     "2": 39,
+     "3": 20,
+     "4": 34,
+     "5": 24,
+     "6": 42,
+     "7": 23,
+     "8": 31
+    },
+    "main_phases": [
+     1,
+     2,
+     5,
+     6
+    ],
+    "side_phases": [
+     3,
+     4,
+     7,
+     8
+    ],
+    "main_block_s": 66,
+    "side_block_s": 54,
+    "clearance_main_s": 13.6,
+    "clearance_side_s": 13.4,
+    "L_s": 27.0,
+    "yellow_main_s": 6.0,
+    "all_red_main_s": 0.8,
+    "yellow_side_s": 6.0,
+    "all_red_side_s": 0.7,
+    "g_main_s": 52.4,
+    "lead_left_s": 25.5,
+    "main_start_s": 117.5,
+    "lost_time_basis": "signal_sequence",
+    "note": "2-phase reduction (signal_sequence): main green = Big Bend block minus its clearances; main start = County offset (start of Big Bend through green) minus the leading protected-left split"
+   }
+  }
+ ],
+ "links": [
+  {
+   "from": "051",
+   "to": "040",
+   "length_m": 466.2,
+   "length_source": "derived",
+   "length_evidence": "straight-line distance between County signal coordinates",
+   "speed_mps": 13.41,
+   "speed_source": "measured",
+   "tau_s": 34.76
+  },
+  {
+   "from": "040",
+   "to": "063",
+   "length_m": 454.8,
+   "length_source": "derived",
+   "length_evidence": "straight-line distance between County signal coordinates",
+   "speed_mps": 15.65,
+   "speed_source": "measured",
+   "tau_s": 29.07
+  },
+  {
+   "from": "063",
+   "to": "034",
+   "length_m": 970.2,
+   "length_source": "derived",
+   "length_evidence": "straight-line distance between County signal coordinates",
+   "speed_mps": 15.65,
+   "speed_source": "measured",
+   "tau_s": 62.01
+  }
+ ],
+ "params": {
+  "L_s": 24.25,
+  "L_source": "measured",
+  "L_evidence": "mean of per-light yellow+all-red (main + side) from County timing sheets; per-light values in lights[].timing.L_s",
+  "p": 0.8,
+  "g_min_s": 10.0,
+  "C_min_s": 60.0,
+  "C_max_s": 150.0,
+  "x_max": 0.9,
+  "model_source": "assumed",
+  "yellow_s": 3.5,
+  "all_red_s": 0.5,
+  "sat_flow_per_lane_vph": 1800
+ }
+}

@@ -1,0 +1,42 @@
+signal_id,location,route,type,owner,file_number,turned_on,lat,lon,notes
+125,Delmar Boulevard and North and South Road,Delmar_Boulevard_McKelvey_to_Big_Bend,Traffic Signal,COUNTY,6-15,1972-06-01,38.65933,-90.33751,Accepted on ARS
+119,Delmar Boulevard and Hanley Road,Hanley_Road_Laclede_Station_to_Saint_Charles_Rock,Traffic Signal,COUNTY,2-37,1968-01-01,38.65888,-90.33276,
+121,Delmar Boulevard and Jackson Avenue,Delmar_Boulevard_McKelvey_to_Big_Bend,Traffic Signal,COUNTY,3-29,1971-01-19,38.6583,-90.32868,
+210,Kingsland Avenue and Loop North,Kingsland_Avenue_Delmar_to_Olive,Traffic Signal,COUNTY,5-9,1972-06-01,38.65749,-90.30854,
+124,Delmar Boulevard and Midland Boulevard,Delmar_Boulevard_McKelvey_to_Big_Bend,Traffic Signal,COUNTY,2-14,1971-01-19,38.65749,-90.32062,
+037,Big Bend Boulevard and Delmar Avenue,Delmar_Boulevard_McKelvey_to_Big_Bend,Traffic Signal,COUNTY,6-3,1972-06-01,38.65682,-90.31394,Accepted on ARS
+045,Big Bend Boulevard and Kingsbury Boulevard,Big_Bend_Boulevard_Berry_to_Delmar,Traffic Signal,COUNTY,5-24,1981-10-06,38.65421,-90.31447,
+178,Hanley Road and Pershing Avenue,Hanley_Road_Laclede_Station_to_Saint_Charles_Rock,Traffic Signal,COUNTY,3-1,1968-01-01,38.65404,-90.33351,
+157,Forest Park Parkway and Pershing Avenue,Forest_Park_Parkway_170_to_STLCity_Limit,Traffic Signal,COUNTY,2-43,1970-12-10,38.65214,-90.32177,
+257,"Forest Park Parkway, east of Williams Avenue, near Flynn Park Elementary School",Forest_Park_Parkway_170_to_STLCity_Limit,Pedestrian Signal,COUNTY,11-39,1972-06-01,38.65187,-90.31821,Accepted on ARS
+051,Big Bend Boulevard and Forest Park Parkway,Forest_Park_Parkway_170_to_STLCity_Limit,Traffic Signal,COUNTY,5-33,1972-06-01,38.6515,-90.31493,Accepted on ARS
+493,Hanley Road (North) and Maryland Avenue,Hanley_Road_Laclede_Station_to_Saint_Charles_Rock,Traffic Signal,COUNTY,10-5,1996-09-23,38.65129,-90.33392,Accepted on ARS
+256,"Forest Park Parkway and Washington University West Entrance (Throop Drive), east of Big Bend Boulevard",Forest_Park_Parkway_170_to_STLCity_Limit,Traffic Signal,COUNTY,3-16,1972-06-01,38.651,-90.31125,Accepted on ARS
+492,Hanley Road and Forsyth Boulevard,Hanley_Road_Laclede_Station_to_Saint_Charles_Rock,Traffic Signal,COUNTY,10-4,1996-09-23,38.64989,-90.33408,Accepted on ARS
+255,"Forest Park Parkway and Washington University East Entrance (Hoyt Drive), west of Skinker Boulevard",Forest_Park_Parkway_170_to_STLCity_Limit,Traffic Signal,COUNTY,3-14,1972-06-01,38.64959,-90.30371,Accepted on ARS
+497,Forsyth Boulevard and Bland Drive,Bland_Drive_Forest_Park_Parkway_to_Forsyth,Traffic Signal,COUNTY,9-49,1997-04-14,38.64862,-90.32814,Accepted on ARS
+491,Hanley Road (South) and Carondelet Avenue -Carondelet Plaza,Hanley_Road_Laclede_Station_to_Saint_Charles_Rock,Traffic Signal,COUNTY,10-2,1996-09-23,38.64854,-90.3343,Accepted on ARS
+040,Big Bend Boulevard and Forsyth Boulevard,Big_Bend_Boulevard_Berry_to_Delmar,Traffic Signal,COUNTY,5-23,1972-12-01,38.64736,-90.31578,Accepted on ARS
+490,Hanley Road (South) and Bonhomme Avenue -Commercial Entrance,Hanley_Road_Laclede_Station_to_Saint_Charles_Rock,Traffic Signal,COUNTY,10-1,1996-09-23,38.64727,-90.33447,Accepted on ARS
+448,Shaw Park Drive and Bemiston Avenue (South),Shaw_Park_Drive_Forest_Park_to_Hanley,Traffic Signal,COUNTY,9-2,1992-03-13,38.64616,-90.33737,Accepted on ARS
+063,Big Bend Boulevard and Wydown Boulevard,Big_Bend_Boulevard_Berry_to_Delmar,Traffic Signal,COUNTY,7-17,1972-12-01,38.64332,-90.3166,Accepted on ARS
+489,Hanley Road (South) and Polo Drive -Wydown Boulevard,Hanley_Road_Laclede_Station_to_Saint_Charles_Rock,Traffic Signal,COUNTY,10-6,1996-09-23,38.6431,-90.33496,Accepted on ARS
+494,Hanley Road (South) and Davis Drive - Commercial Exit,Hanley_Road_Laclede_Station_to_Saint_Charles_Rock,Traffic Signal,COUNTY,10-3,1996-09-23,38.64056,-90.33534,Accepted on ARS
+108,Clayton Road and Hanley Road,Hanley_Road_Laclede_Station_to_Saint_Charles_Rock,Traffic Signal,COUNTY,5-20,1970-11-02,38.63776,-90.33557,
+106,Clayton Road and Central Avenue (South) - East Linden Avenue,Clayton_Road_Lay_to_STLCity_Limit,Traffic Signal,COUNTY,7-30,1974-08-22,38.63766,-90.33948,
+175,Hanley Road and Lake Forest Drive,Hanley_Road_Laclede_Station_to_Saint_Charles_Rock,Traffic Signal,COUNTY,5-20,1970-11-02,38.63731,-90.33537,
+107,Clayton Road and Glenridge Drive,Clayton_Road_Lay_to_STLCity_Limit,Traffic Signal,COUNTY,6-24,1972-12-01,38.63683,-90.32976,
+102,Clayton Road and Boland Place - Crestwood Drive,Clayton_Road_Lay_to_STLCity_Limit,Traffic Signal,COUNTY,6-23,1975-06-01,38.63588,-90.32499,
+034,Big Bend Boulevard and Clayton Road,Big_Bend_Boulevard_Berry_to_Delmar,Traffic Signal,COUNTY,7-19,1972-12-01,38.63473,-90.31856,Accepted on ARS
+471,"Clayton Road at Esquire Theatre, west of Concordia Lane",Clayton_Road_Lay_to_STLCity_Limit,Pedestrian Signal,COUNTY,12-27,1994-12-16,38.63459,-90.31659,
+477,Clayton Road and Highland Terrace at St. Rita Avenue,Clayton_Road_Lay_to_STLCity_Limit,Traffic Signal,COUNTY,9-44,1995-07-05,38.63429,-90.3142,
+101,Clayton Road and Bellevue Avenue - Seminary Place,Clayton_Road_Lay_to_STLCity_Limit,Traffic Signal,COUNTY,6-25,1972-12-01,38.63412,-90.31189,Accepted on ARS
+105,Clayton Road and DeMun Avenue - St. Mary's Health Center Entrance,Clayton_Road_Lay_to_STLCity_Limit,Traffic Signal,COUNTY,6-26,1972-12-01,38.6339,-90.30975,Accepted on ARS
+500,Big Bend Boulevard and Ethel Avenue,Big_Bend_Boulevard_Berry_to_Delmar,Traffic Signal,COUNTY,10-7,1997-07-16,38.63307,-90.31885,
+062,Big Bend Boulevard and Wise Avenue,Big_Bend_Boulevard_Berry_to_Delmar,Traffic Signal,COUNTY,8-16,1974-11-13,38.63104,-90.31927,
+738,Hanley Road and I-64 Eastbound Collector Road and I-64 Westbound Off Ramp,Hanley_Road_Laclede_Station_to_Saint_Charles_Rock,Traffic Signal,COUNTY,5-43,2009-12-06,38.62973,-90.3349,
+591,Eager Road and Musick Memorial Drive,Eager_Road_Brentwood_to_Hanley,Traffic Signal,COUNTY,1-35,2003-10-23,38.62921,-90.33775,
+548,"Eager Road and Brentwood Pointe Shopping Center West Entrance, west of Musick Memorial Drive",Eager_Road_Brentwood_to_Hanley,Traffic Signal,COUNTY,1-11,2001-11-16,38.6292,-90.34002,
+739,Big Bend Boulevard and I-64 Eastbound Off Ramp and I-64 Westbound Collector Road,Big_Bend_Boulevard_Berry_to_Delmar,Traffic Signal,COUNTY,6-8,2009-12-06,38.62919,-90.31971,
+036,Big Bend Boulevard and Dale Avenue,Big_Bend_Boulevard_Berry_to_Delmar,Traffic Signal,COUNTY,8-17,1974-08-19,38.62779,-90.31995,
+169,Hanley Road and Dale Avenue - Musick Memorial Drive,Hanley_Road_Laclede_Station_to_Saint_Charles_Rock,Traffic Signal,COUNTY,1-44,1970-10-01,38.62766,-90.33488,

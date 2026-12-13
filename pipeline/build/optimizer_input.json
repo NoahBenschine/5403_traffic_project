@@ -1,0 +1,127 @@
+{
+ "about": "Big Bend Blvd corridor, PM peak. Main road = Big Bend (NB/SB); side = cross street (EB/WB). Units: veh/h, s.",
+ "dataset_version": "v2",
+ "built": "2026-11-23T23:02:53",
+ "lights": [
+  {
+   "id": "051",
+   "name": "Forest Park Pkwy",
+   "q": {
+    "NB": 585.0,
+    "SB": 730.0,
+    "EB": 963.0,
+    "WB": 1081.0
+   },
+   "s": {
+    "NB": 2632.5,
+    "SB": 3285.0,
+    "EB": 2456.9,
+    "WB": 2758.0
+   },
+   "lanes": {
+    "NB": 2,
+    "SB": 2,
+    "EB": 3,
+    "WB": 3
+   }
+  },
+  {
+   "id": "040",
+   "name": "Forsyth",
+   "q": {
+    "NB": 854.0,
+    "SB": 977.0,
+    "EB": 710.0,
+    "WB": 745.0
+   },
+   "s": {
+    "NB": 2555.7,
+    "SB": 2923.8,
+    "EB": 2635.1,
+    "WB": 2764.9
+   },
+   "lanes": {
+    "NB": 2,
+    "SB": 2,
+    "EB": 3,
+    "WB": 3
+   }
+  },
+  {
+   "id": "063",
+   "name": "Wydown",
+   "q": {
+    "NB": 743.0,
+    "SB": 1630.0,
+    "EB": 251.0,
+    "WB": 298.0
+   },
+   "s": {
+    "NB": 1639.1,
+    "SB": 3595.8,
+    "EB": 1536.7,
+    "WB": 1824.4
+   },
+   "lanes": {
+    "NB": 2,
+    "SB": 2,
+    "EB": 2,
+    "WB": 2
+   }
+  },
+  {
+   "id": "034",
+   "name": "Clayton Rd",
+   "q": {
+    "NB": 622.0,
+    "SB": 1626.0,
+    "EB": 892.0,
+    "WB": 1031.0
+   },
+   "s": {
+    "NB": 1459.6,
+    "SB": 3815.6,
+    "EB": 3226.0,
+    "WB": 3728.8
+   },
+   "lanes": {
+    "NB": 2,
+    "SB": 2,
+    "EB": 4,
+    "WB": 4
+   }
+  }
+ ],
+ "links": [
+  {
+   "frm": "051",
+   "to": "040",
+   "length_m": 466.2,
+   "speed_mps": 13.41,
+   "tau_s": 34.76
+  },
+  {
+   "frm": "040",
+   "to": "063",
+   "length_m": 454.8,
+   "speed_mps": 15.65,
+   "tau_s": 29.07
+  },
+  {
+   "frm": "063",
+   "to": "034",
+   "length_m": 970.2,
+   "speed_mps": 15.65,
+   "tau_s": 62.01
+  }
+ ],
+ "params": {
+  "L_s": 24.25,
+  "p": 0.8,
+  "g_min_s": 10.0,
+  "C_min_s": 60.0,
+  "C_max_s": 150.0,
+  "x_max": 0.9
+ },
+ "platoon_direction": "SB platoons run light i -> i+1 (north->south); NB platoons run i+1 -> i"
+}

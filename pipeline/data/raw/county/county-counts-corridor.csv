@@ -1,0 +1,23 @@
+location_id,on_street,at_street,side,year,month,AWT_avg_weekday_veh,peak_hour_vol,peak_hour_start,max24h_vol,max24h_day
+1062,Big Bend Blvd,Wydown Blvd,S,2015,June,27110,3150,5:00,28596,Fri
+1062,Big Bend Blvd,Wydown Blvd,S,2026,April,18456,2039,8:00,23224,Fri
+1063,Big Bend Blvd,Forest Park Pkwy,N,2015,June,19730,2189,5:00,20009,Wed
+1063,Big Bend Blvd,Forest Park Pkwy,N,2026,May,17006,1634,4:00,17541,Thu
+1064,Big Bend Blvd,Forsyth Blvd,S,2018,October,25487,2603,5:00,2603,Fri
+1064,Big Bend Blvd,Forsyth Blvd,S,2018,October,24740,2600,5:00,26800,Fri
+117,Big Bend Blvd,Clayton Rd,N,2015,May,28810,2827,8:00,31518,Thu
+117,Big Bend Blvd,Clayton Rd,N,2026,April,23330,2267,4:00,24056,Fri
+118,Big Bend Blvd,Clayton Rd,S,2015,May,26820,2487,5:00,27457,Thu
+118,Big Bend Blvd,Clayton Rd,S,2026,May,22860,1847,2:00,23721,Wed
+119,Big Bend Blvd,Delmar Blvd,S,2015,June,18260,1909,5:00,19043,Fri
+119,Big Bend Blvd,Delmar Blvd,S,2026,March,20027,1894,4:00,20858,Fri
+123,Big Bend Blvd,Forsyth Blvd,N,2018,October,24217,2178,5:00,24214,Fri
+123,Big Bend Blvd,Forsyth Blvd,N,2018,October,22440,2180,5:00,24200,Fri
+132,Big Bend Blvd,Forest Park Pkwy,S,2015,June,15040,1527,5:00,15422,Fri
+132,Big Bend Blvd,Forest Park Pkwy,S,2026,May,17843,1615,4:00,18680,Fri
+296,Delmar Blvd,Big Bend Blvd,W,2014,March,19590,2131,5:00,20702,Fri
+296,Delmar Blvd,Big Bend Blvd,W,2023,December,20150,2380,4:00,22120,Fri
+387,Forest Park Parkway,Big Bend Blvd,E,2014,April,24520,2518,5:00,25172,Fri
+387,Forest Park Parkway,Big Bend Blvd,E,2026,April,20525,2312,8:00,22827,Mon
+388,Forest Park Parkway,Big Bend Blvd,W,2014,April,22480,2337,5:00,23008,Fri
+388,Forest Park Parkway,Big Bend Blvd,W,2024,April,21154,2396,5:00,22435,Thu

@@ -1,0 +1,11 @@
+# printed hourly totals (5:00 PM hour) and 15-minute intersection totals on the sheet
+kind,key,L,T,R,peds,app_total
+grand,SB,120,505,105,8,738
+grand,WB,148,713,220,0,1081
+grand,NB,95,415,75,8,593
+grand,EB,239,661,63,2,965
+int,17:00,,,,,908
+int,17:15,,,,,990
+int,17:30,,,,,726
+int,17:45,,,,,753
+int,grand,,,,,3377
